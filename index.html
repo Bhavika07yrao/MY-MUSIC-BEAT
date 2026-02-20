@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CineScore AI – Film Background Score Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<header>
+<h1>🎬 CineScore AI</h1>
+<p>Create Cinematic Background Scores in Seconds</p>
+</header>
+
+<section class="controls">
+
+<h3>Select Scene Mood</h3>
+<div class="card-group">
+<div class="card" onclick="selectOption('mood','suspense')">Suspense</div>
+<div class="card" onclick="selectOption('mood','emotional')">Emotional</div>
+<div class="card" onclick="selectOption('mood','dark')">Dark</div>
+<div class="card" onclick="selectOption('mood','action')">Action</div>
+<div class="card" onclick="selectOption('mood','romantic')">Romantic</div>
+</div>
+
+<h3>Select Pacing</h3>
+<div class="card-group">
+<div class="card" onclick="selectOption('pacing','slow')">Slow</div>
+<div class="card" onclick="selectOption('pacing','medium')">Medium</div>
+<div class="card" onclick="selectOption('pacing','fast')">Fast</div>
+</div>
+
+<h3>Intensity</h3>
+<input type="range" id="intensity" min="0.2" max="1" step="0.1" value="0.5">
+
+<div class="buttons">
+<button onclick="generateScore()">▶ Generate Score</button>
+<button onclick="stopScore()">⏹ Stop</button>
+</div>
+
+</section>
+
+<section class="visualizer">
+<div id="bars"></div>
+</section>
+
+<footer>
+<p id="status">Ready to compose your cinematic atmosphere...</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
